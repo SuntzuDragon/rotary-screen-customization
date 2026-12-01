@@ -14,10 +14,10 @@
     "esptool-js": "^0.6.1"
   },
   "devDependencies": {
-    "@types/node": "^26.5.0",
-    "@types/w3c-web-serial": "^1.0.8",
-    "typescript": "^5.9.0",
-    "vite": "^8.2.2",
-    "vitest": "^4.1.11"
+    "@types/node": "^26.6.11",
+    "@types/w3c-web-serial": "^1.0.9",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^4.1.12"
   }
 }

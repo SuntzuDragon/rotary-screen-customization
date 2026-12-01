@@ -10,10 +10,12 @@ onlyBuiltDependencies:
   - esbuild
   - workerd
 
-# @cloudflare/vitest-pool-workers 0.22.0 bundles a miniflare that pins
-# sharp 0.35.2, which has high-severity advisories (GHSA-rgj7-g3m4-5g8c) fixed
-# in the 0.35.4 patch release -- the version wrangler's own miniflare already
-# uses. Test tooling only; nothing here ships. Scoped to the vulnerable range,
-# so it stops applying on its own once the pool updates. Delete it then.
+# @cloudflare/vitest-pool-workers bundles a miniflare that pins sharp, undici
+# and zod versions with high-severity advisories, all fixed in later patch
+# releases. Test tooling only; nothing here ships. Each override is scoped to
+# the vulnerable range, so it stops applying on its own once the pool updates.
+# Delete them then.
 overrides:
-  'sharp@<0.35.4': 0.35.4
+  'sharp@<0.35.5': 0.35.6
+  'undici@>=7.0.0 <7.30.1': 7.30.2
+  'zod@>=4.0.0 <4.6.6': 4.6.7
